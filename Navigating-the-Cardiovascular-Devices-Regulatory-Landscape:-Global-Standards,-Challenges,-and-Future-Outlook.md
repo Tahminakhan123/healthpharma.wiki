@@ -4,7 +4,7 @@ Cardiovascular diseases (CVDs) remain the leading cause of mortality worldwide, 
 This article provides a detailed overview of the cardiovascular devices regulatory landscape across major global markets, highlighting approval processes, regulatory authorities, compliance requirements, and emerging trends shaping the future of cardiovascular technology.
 
 ## Classification of Cardiovascular Devices
-Cardiovascular devices are classified based on their risk level to the patient:
+[Cardiovascular devices](https://www.marketresearchfuture.com/medintellix/cardiovascular-devices-regulatory-landscape)are classified based on their risk level to the patient:
 
 Class I (Low Risk): External accessories like stethoscopes or ECG electrodes.
 
